@@ -1,0 +1,36 @@
+/* Custom Branding for BOAT */
+.navbar-brand {
+  font-family: 'Arial Black', sans-serif; /* Thick, bold font */
+  letter-spacing: -1px;
+}
+
+.brand-red {
+  color: #ff0000; /* Bright Red */
+}
+
+.brand-black {
+  color: #000000; /* Pure Black */
+}
+
+/* Cart Button Styling */
+.cart-btn {
+  border: none;
+  background: transparent;
+  font-size: 1.2rem;
+  padding: 8px 12px;
+  transition: transform 0.2s;
+}
+
+.cart-btn:hover {
+  transform: scale(1.1);
+  color: #ff0000;
+}
+
+/* Ensuring the search bar and cart align nicely on mobile */
+@media (max-width: 991px) {
+  .navbar-form-container {
+    margin-top: 15px;
+    border-top: 1px solid #dee2e6;
+    padding-top: 15px;
+  }
+}

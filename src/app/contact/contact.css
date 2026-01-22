@@ -1,0 +1,63 @@
+/* Contact Section Background */
+.contact-section {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+/* Info Icon Styling */
+.contact-icon {
+    width: 50px;
+    height: 50px;
+    background: #1a1a1a;
+    border: 1px solid #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 1.5rem;
+}
+
+/* Form Card Styling */
+.contact-card {
+    background: #0a0a0a;
+    border: 1px solid #222;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Custom Styled Inputs */
+.custom-input {
+    background-color: #111 !important;
+    border: 1px solid #333 !important;
+    color: #ffffff !important;
+    padding: 12px 15px;
+    transition: all 0.3s ease;
+}
+
+.custom-input:focus {
+    background-color: #151515 !important;
+    border-color: #ff0000 !important;
+    box-shadow: none !important;
+}
+
+.custom-input::placeholder {
+    color: #555;
+}
+
+/* Submit Button */
+.btn-danger {
+    background-color: #ff0000;
+    border: none;
+    letter-spacing: 1px;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-danger:hover {
+    background-color: #cc0000;
+    transform: translateY(-2px);
+}
+
+/* Form Labels */
+.form-label {
+    color: #888;
+    margin-bottom: 8px;
+}

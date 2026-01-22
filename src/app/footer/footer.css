@@ -1,0 +1,52 @@
+.footer-section {
+  background-color: #f8f9fa; /* Light grey to match navbar-body-tertiary */
+  padding-top: 60px;
+  border-top: 1px solid #e0e0e0;
+}
+
+/* Matching the BOAT Branding */
+.footer-brand .brand-red {
+  color: #ff0000;
+}
+
+.footer-brand .brand-black {
+  color: #000000;
+}
+
+/* Link Styling */
+.footer-link {
+  text-decoration: none;
+  color: #6c757d;
+  display: block;
+  margin-bottom: 8px;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #ff0000; /* Red hover effect */
+}
+
+.social-links a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.social-links a:hover {
+  color: #ff0000;
+}
+
+/* Form Styling */
+.newsletter-form input {
+  border-radius: 4px;
+}
+
+.newsletter-form .btn-danger {
+  background-color: #ff0000;
+  border: none;
+}
+
+.newsletter-form .btn-danger:hover {
+  background-color: #cc0000;
+}
